@@ -1,0 +1,1811 @@
+[
+  {
+    "timestamp": "2026-04-26T17:36:25.765203+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 190000,
+    "local_payload_tokens": 189932,
+    "local_input_tokens": 189936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "fde86613-9421-4437-98f0-9b16f2486966",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0d7fc12fc089b4cd0069ee4d13c8188190a99df714d43aa242",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777224979,
+      "completed_at": 1777224985,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_0d7fc12fc089b4cd0069ee4d191ff081909b75f5ff41243962",
+          "response_id": "resp_0d7fc12fc089b4cd0069ee4d13c8188190a99df714d43aa242",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_0d7fc12fc089b4cd0069ee4d194af88190988c691a6ab5c6e2",
+          "response_id": "resp_0d7fc12fc089b4cd0069ee4d13c8188190a99df714d43aa242",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 189942,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 189958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 380719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:36:32.996935+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 210000,
+    "local_payload_tokens": 209932,
+    "local_input_tokens": 209936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "30f2fb3a-0b1b-4cad-94cd-056e4f13fd11",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_02c2def59e3e400d0069ee4d1f6d408197826062981d7b1adb",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777224991,
+      "completed_at": 1777224992,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_02c2def59e3e400d0069ee4d2079b881979172b946320aec7d",
+          "response_id": "resp_02c2def59e3e400d0069ee4d1f6d408197826062981d7b1adb",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_02c2def59e3e400d0069ee4d20a3148197ae98c70a7e018628",
+          "response_id": "resp_02c2def59e3e400d0069ee4d1f6d408197826062981d7b1adb",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 209942,
+        "input_tokens_details": {
+          "cached_tokens": 189824
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 209958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 420719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 22,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:36:42.045781+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 270000,
+    "local_payload_tokens": 269932,
+    "local_input_tokens": 269936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "6cce7025-6191-47a7-a445-7713dbf42910",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0754941e0d1917690069ee4d26f1e48197b90fac1357864702",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777224999,
+      "completed_at": 1777225001,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_0754941e0d1917690069ee4d2956648197bfcd4600fedef424",
+          "response_id": "resp_0754941e0d1917690069ee4d26f1e48197b90fac1357864702",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_0754941e0d1917690069ee4d299b3c819797fccb6605e2d4d4",
+          "response_id": "resp_0754941e0d1917690069ee4d26f1e48197b90fac1357864702",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 269942,
+        "input_tokens_details": {
+          "cached_tokens": 209792
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 269958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 540719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:36:58.211229+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 280000,
+    "local_payload_tokens": 279932,
+    "local_input_tokens": 279936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "9cc39366-e30d-4c3c-994d-37ead3c5af34",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_07b9b4935c916a070069ee4d30aefc8194ab8ac1c291114d77",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225009,
+      "completed_at": 1777225017,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_07b9b4935c916a070069ee4d3907f881948b4703fb8e7b4ef3",
+          "response_id": "resp_07b9b4935c916a070069ee4d30aefc8194ab8ac1c291114d77",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_07b9b4935c916a070069ee4d39220081948f0ac69321b9a12a",
+          "response_id": "resp_07b9b4935c916a070069ee4d30aefc8194ab8ac1c291114d77",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 279942,
+        "input_tokens_details": {
+          "cached_tokens": 269824
+        },
+        "output_tokens": 15,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 279957
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 560719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 16,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:37:10.682644+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 399000,
+    "local_payload_tokens": 398932,
+    "local_input_tokens": 398936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "1b4151d1-b07c-46fd-802b-690eceecbe0a",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0078b5cc70db9f460069ee4d4020588193a9df39477efe69fd",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225024,
+      "completed_at": 1777225030,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_0078b5cc70db9f460069ee4d45b35081938dad05b8e5d65a31",
+          "response_id": "resp_0078b5cc70db9f460069ee4d4020588193a9df39477efe69fd",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_0078b5cc70db9f460069ee4d45f4cc8193894b439aa02d861e",
+          "response_id": "resp_0078b5cc70db9f460069ee4d4020588193a9df39477efe69fd",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 398942,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 398958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 798719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:37:19.274634+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 401000,
+    "local_payload_tokens": 400932,
+    "local_input_tokens": 400936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "3af7b425-f372-4b04-9cfa-d4532571b28c",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0a06a5151959d9930069ee4d4cb1c0819386f5d0c2c2697991",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225036,
+      "completed_at": 1777225038,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_0a06a5151959d9930069ee4d4e2dcc81939c8cbea16651f392",
+          "response_id": "resp_0a06a5151959d9930069ee4d4cb1c0819386f5d0c2c2697991",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_0a06a5151959d9930069ee4d4e6ed08193b8edd93b338c3dbf",
+          "response_id": "resp_0a06a5151959d9930069ee4d4cb1c0819386f5d0c2c2697991",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 400942,
+        "input_tokens_details": {
+          "cached_tokens": 398592
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 400958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 802719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:37:38.012688+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 920000,
+    "local_payload_tokens": 919932,
+    "local_input_tokens": 919936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "4f384986-e5c0-4c12-814f-7ea5426705d1",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0023d54fa836321a0069ee4d55d9f8819080b93ed57a9b75ba",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225046,
+      "completed_at": 1777225057,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_0023d54fa836321a0069ee4d6068888190b2f462c1b31b52fc",
+          "response_id": "resp_0023d54fa836321a0069ee4d55d9f8819080b93ed57a9b75ba",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_0023d54fa836321a0069ee4d60c11881909788588db25e3564",
+          "response_id": "resp_0023d54fa836321a0069ee4d55d9f8819080b93ed57a9b75ba",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 919942,
+        "input_tokens_details": {
+          "cached_tokens": 400640
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 919958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 1840719,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:37:47.672384+00:00",
+    "deployment": "gpt-5.4",
+    "target_input_tokens": 923000,
+    "local_payload_tokens": 922932,
+    "local_input_tokens": 922936,
+    "max_output_tokens": 16,
+    "status_code": 400,
+    "ok": false,
+    "classification": "rejected_likely_limit",
+    "apim_request_id": "43867503-e4e7-404a-a315-9f9e23d88c9c",
+    "x_ms_request_id": null,
+    "response": {
+      "error": {
+        "message": "Your input exceeds the context window of this model. Please adjust your input and try again.",
+        "type": "invalid_request_error",
+        "param": "input",
+        "code": "context_length_exceeded"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:37:53.633170+00:00",
+    "deployment": "gpt-5.4-mini",
+    "target_input_tokens": 190000,
+    "local_payload_tokens": 189932,
+    "local_input_tokens": 189936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "09a84507-bcc9-4d21-94ce-a8898daec160",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-mini",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_02806893784f784b0069ee4d6c5890819395211fe65d174f8b",
+      "object": "response",
+      "status": "incomplete",
+      "created_at": 1777225068,
+      "error": null,
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_02806893784f784b0069ee4d7146648193ad652d2d542f3f7a",
+          "response_id": "resp_02806893784f784b0069ee4d6c5890819395211fe65d174f8b",
+          "summary": []
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 189942,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 189958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 380718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 36,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:01.954096+00:00",
+    "deployment": "gpt-5.4-mini",
+    "target_input_tokens": 210000,
+    "local_payload_tokens": 209932,
+    "local_input_tokens": 209936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "68f3f075-70c5-42c9-b254-1cc033b95a35",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-mini",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_07916371179c5c090069ee4d77578c8190934cc8e208a468de",
+      "object": "response",
+      "status": "incomplete",
+      "created_at": 1777225079,
+      "error": null,
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_07916371179c5c090069ee4d797d4081909d0e7a9d882707f9",
+          "response_id": "resp_07916371179c5c090069ee4d77578c8190934cc8e208a468de",
+          "summary": []
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 209942,
+        "input_tokens_details": {
+          "cached_tokens": 189696
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 209958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 420718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 36,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:12.996290+00:00",
+    "deployment": "gpt-5.4-mini",
+    "target_input_tokens": 270000,
+    "local_payload_tokens": 269932,
+    "local_input_tokens": 269936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "0cbbd4b3-ff27-498f-91d0-e5de980a9f99",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-mini",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_08bba5a69e3e14900069ee4d7fdf1081979ac9920fd27b39f9",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225088,
+      "completed_at": 1777225092,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "reasoning",
+          "id": "rs_08bba5a69e3e14900069ee4d845b448197bd8fb80939773c82",
+          "response_id": "resp_08bba5a69e3e14900069ee4d7fdf1081979ac9920fd27b39f9",
+          "summary": []
+        },
+        {
+          "type": "message",
+          "id": "msg_08bba5a69e3e14900069ee4d846a388197a4b73485c6e6bb18",
+          "response_id": "resp_08bba5a69e3e14900069ee4d7fdf1081979ac9920fd27b39f9",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 269942,
+        "input_tokens_details": {
+          "cached_tokens": 209664
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 269958
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 540718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 25,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:21.277931+00:00",
+    "deployment": "gpt-5.4-mini",
+    "target_input_tokens": 280000,
+    "local_payload_tokens": 279932,
+    "local_input_tokens": 279936,
+    "max_output_tokens": 16,
+    "status_code": 400,
+    "ok": false,
+    "classification": "rejected_likely_limit",
+    "apim_request_id": "d250c5d2-b88a-4225-9441-60c1f4bad2ae",
+    "x_ms_request_id": null,
+    "response": {
+      "error": {
+        "message": "Your input exceeds the context window of this model. Please adjust your input and try again.",
+        "type": "invalid_request_error",
+        "param": "input",
+        "code": "context_length_exceeded"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:27.044749+00:00",
+    "deployment": "gpt-5.4-nano",
+    "target_input_tokens": 190000,
+    "local_payload_tokens": 189932,
+    "local_input_tokens": 189936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "d365c740-257c-42fc-8acd-f2bf7d82b850",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-nano",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0536ecb6dd27a6270069ee4d8dfe208196bdb2ffd5a90893dd",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225102,
+      "completed_at": 1777225106,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "message",
+          "id": "msg_0536ecb6dd27a6270069ee4d92a27881969af02fff19e3d043",
+          "response_id": "resp_0536ecb6dd27a6270069ee4d8dfe208196bdb2ffd5a90893dd",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 189942,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 189947
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 380718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 2,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:35.467723+00:00",
+    "deployment": "gpt-5.4-nano",
+    "target_input_tokens": 210000,
+    "local_payload_tokens": 209932,
+    "local_input_tokens": 209936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "bdecf55a-1012-47c8-85cb-c3fbed071ff9",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-nano",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_01ce58a303b28c570069ee4d98b158819685464250883ab3db",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225112,
+      "completed_at": 1777225115,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "message",
+          "id": "msg_01ce58a303b28c570069ee4d9afe108196ac1a79ab071128a1",
+          "response_id": "resp_01ce58a303b28c570069ee4d98b158819685464250883ab3db",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 209942,
+        "input_tokens_details": {
+          "cached_tokens": 189184
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 209947
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 420718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 2,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:44.916908+00:00",
+    "deployment": "gpt-5.4-nano",
+    "target_input_tokens": 270000,
+    "local_payload_tokens": 269932,
+    "local_input_tokens": 269936,
+    "max_output_tokens": 16,
+    "status_code": 200,
+    "ok": true,
+    "classification": "accepted",
+    "apim_request_id": "6d3e9499-2281-49d1-9bce-2d974fa5f168",
+    "x_ms_request_id": null,
+    "response": {
+      "metadata": {},
+      "top_logprobs": 0,
+      "temperature": 1,
+      "top_p": 0.98,
+      "service_tier": "default",
+      "model": "gpt-5.4-nano",
+      "reasoning": {
+        "effort": "low"
+      },
+      "background": false,
+      "max_output_tokens": 16,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tools": [],
+      "tool_choice": "auto",
+      "truncation": "disabled",
+      "id": "resp_0719df81ae1f7f900069ee4da140ec81968dd8ed83268d0dc5",
+      "object": "response",
+      "status": "completed",
+      "created_at": 1777225121,
+      "completed_at": 1777225124,
+      "error": null,
+      "incomplete_details": null,
+      "output": [
+        {
+          "type": "message",
+          "id": "msg_0719df81ae1f7f900069ee4da48c488196a867f1f833ddc8e8",
+          "response_id": "resp_0719df81ae1f7f900069ee4da140ec81968dd8ed83268d0dc5",
+          "phase": "final_answer",
+          "role": "assistant",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "OK",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "status": "completed"
+        }
+      ],
+      "instructions": null,
+      "usage": {
+        "input_tokens": 269942,
+        "input_tokens_details": {
+          "cached_tokens": 209664
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 269947
+      },
+      "parallel_tool_calls": true,
+      "agent_reference": null,
+      "content_filters": [
+        {
+          "blocked": false,
+          "source_type": "prompt",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 540718,
+            "check_offset": 0
+          }
+        },
+        {
+          "blocked": false,
+          "source_type": "completion",
+          "content_filter_raw": [],
+          "content_filter_results": {
+            "hate": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "sexual": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "violence": {
+              "filtered": false,
+              "severity": "safe"
+            },
+            "self_harm": {
+              "filtered": false,
+              "severity": "safe"
+            }
+          },
+          "content_filter_offsets": {
+            "start_offset": 0,
+            "end_offset": 2,
+            "check_offset": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-26T17:38:53.327925+00:00",
+    "deployment": "gpt-5.4-nano",
+    "target_input_tokens": 280000,
+    "local_payload_tokens": 279932,
+    "local_input_tokens": 279936,
+    "max_output_tokens": 16,
+    "status_code": 400,
+    "ok": false,
+    "classification": "rejected_likely_limit",
+    "apim_request_id": "f8e58d4b-8a9f-411c-8235-4e3308e6ab3f",
+    "x_ms_request_id": null,
+    "response": {
+      "error": {
+        "message": "Your input exceeds the context window of this model. Please adjust your input and try again.",
+        "type": "invalid_request_error",
+        "param": "input",
+        "code": "context_length_exceeded"
+      }
+    }
+  }
+]
